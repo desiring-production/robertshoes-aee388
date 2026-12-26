@@ -1,0 +1,1 @@
+import{startAR as m}from"./ar/ar.js";import{makeItem as a}from"./ar-shoes.js";const e=await a();m({name:"new shoes",back:"index.html",make:()=>e.group,unit:1,weight:e.weight,boxes:e.boxes.map(t=>({size:[t.w,t.h,t.d],at:[t.x,t.y,t.z]}))});
